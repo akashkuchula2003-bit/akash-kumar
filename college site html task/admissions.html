@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Admissions - Our College</title>
+</head>
+<body>
+    <header>
+        <h1>Admissions</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="departments.html">Departments</a> |
+            <a href="courses.html">Courses</a> |
+            <a href="admissions.html">Admissions</a> |
+            <a href="events.html">Events</a> |
+            <a href="placements.html">Placements</a> |
+            <a href="faculty.html">Faculty</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <h2>Admissions Process</h2>
+    <img src="assets/admissions_steps.jpg" alt="Admissions Steps">
+
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Program Preferences</legend>
+            <label for="program">Choose a program:</label>
+            <select id="program" name="program">
+                <option value="cse">CSE</option>
+                <option value="ece">ECE</option>
+                <option value="me">Mechanical</option>
+                <option value="management">Management</option>
+            </select><br>
+            <label for="intake">Select intake:</label>
+            <input list="intakes" id="intake" name="intake">
+            <datalist id="intakes">
+                <option value="Fall 2025">
+                <option value="Spring 2026">
+                <option value="Summer 2026">
+            </datalist>
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Info</legend>
+            <label for="score">Entrance Score:</label>
+            <input type="number" id="score" name="score"><br>
+            <label for="hostel">Hostel Required:</label>
+            <input type="checkbox" id="hostel" name="hostel"><br>
+            <label for="resume">Upload Resume:</label>
+            <input type="file" id="resume" name="resume"><br>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset"><br><br>
+
+        <label for="application">Application Progress:</label>
+        <progress id="application" value="50" max="100"></progress><br>
+        <label for="seats">Seat Filling:</label>
+        <meter id="seats" value="75" min="0" max="100"></meter>
+    </form>
+
+    <footer>
+        <address>KMEC College, Knowledge Avenue, Hyderabad, India • +91-40-1234-5678</address>
+  <p>&copy; 2025 ABC College. All rights reserved.</p>
+    </footer>
+</body>
+</html>
